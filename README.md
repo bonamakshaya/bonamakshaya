@@ -1,24 +1,27 @@
-# Hi, I'm Akshaya Bonam 👋
+# Hi, I'm Akshaya Bonam 
 
-🎓 B.Tech Student in Computer Science & Engineering (Data Science)
+I'm a third-year B.Tech student in Computer Science & Engineering (Data Science) at Gokaraju Rangaraju Institute of Engineering and Technology(GRIET), Hyderabad.
 
-💻 Passionate about software development and building practical projects.
+I'm currently learning Full Stack Web Development while strengthening my Java, Python, SQL, and problem-solving skills. I enjoy building projects that solve real-world problems and help me become a better developer.
 
----
-
-## 🌱 Currently Learning
-
-- Java
-- Python
+## 🚀 What I'm Working On
 - Full Stack Web Development
+- Java & Python
+- Data Structures and Algorithms
 - Angular
-- SQL
-- Git & GitHub
+- Personal and college projects
 
----
-
+## 📂 Featured Projects
+- Women Safety Monitoring System
+- Smart Expense Tracker
+  
+## 🎯 My Goals
+- Gain hands-on software development experience
+- Contribute to meaningful projects
+- Secure a Software Development Internship
+- Continue learning and improving every day
+- 
 ## 🛠️ Skills
-
 - HTML
 - CSS
 - JavaScript
@@ -29,15 +32,4 @@
 - Git
 - GitHub
 
----
-
-## 🎯 Goals
-
-- Build real-world software projects
-- Improve problem-solving skills
-- Learn modern web technologies
-- Secure a Software Development Internship
-
----
-
-⭐ Thanks for visiting my GitHub profile!
+Thankyou for visiting my profile!
