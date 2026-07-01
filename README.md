@@ -2,14 +2,13 @@
 
 I'm a third-year B.Tech student in Computer Science & Engineering (Data Science) at Gokaraju Rangaraju Institute of Engineering and Technology(GRIET), Hyderabad.
 
-I'm currently learning Full Stack Web Development while strengthening my Java, Python, SQL, and problem-solving skills. I enjoy learning new technologies and building projects that help me improve as a developer. My GitHub is where I document my learning journey and showcase the projects I'm working on.
+I'm currently learning Full Stack Web Development while strengthening Java, Python, SQL, and problem-solving skills. I enjoy learning new technologies and building projects that help me improve as a developer. My GitHub is where I document my learning journey and showcase the projects I'm working on.
 
 ## 🚀 Currently Working On
 - Full Stack Web Development
 - Java & Python
 - Data Structures and Algorithms
-- Angular
-- Personal and college projects
+- Personal and academic projects
 
 ## 📂 Featured Projects
 - Women Safety Monitoring System
