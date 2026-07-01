@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Akshaya Bonam 👋
 
-<!--
-**bonamakshaya/bonamakshaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student in Computer Science & Engineering (Data Science)
 
-Here are some ideas to get you started:
+💻 Passionate about software development and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 Currently Learning
+
+- Java
+- Python
+- Full Stack Web Development
+- Angular
+- SQL
+- Git & GitHub
+
+---
+
+## 🛠️ Skills
+
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- Java
+- Python
+- SQL
+- Git
+- GitHub
+
+---
+
+## 🎯 Goals
+
+- Build real-world software projects
+- Improve problem-solving skills
+- Learn modern web technologies
+- Secure a Software Development Internship
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
